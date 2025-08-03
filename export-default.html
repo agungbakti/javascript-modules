@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="module">
+
+        import sayHelloDefault from "./scripts/say-heloo.js"
+        import nama from "./scripts/variabel-default.js"
+        import Person from "./scripts/class-default.js"
+        import authorName, {content, title} from "./scripts/multiple-variable.js"
+
+        sayHelloDefault("Agung")
+        console.log(nama)
+        const person = new Person("Agung")
+        person.sayHello("Bakti")
+
+        console.log(authorName)
+        console.log(content)
+        console.log(title)
+
+    </script>
+</body>
+</html>
